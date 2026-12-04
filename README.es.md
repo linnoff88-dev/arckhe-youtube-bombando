@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Radar de lo que explota](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/es/)
+[![Radar de lo que explota](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/)](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/es/)
 
 ## Qué es
 

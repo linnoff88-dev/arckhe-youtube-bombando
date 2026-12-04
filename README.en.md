@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![The trending radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/en/)
+[![The trending radar](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/)](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/en/)
 
 ## What it is
 
